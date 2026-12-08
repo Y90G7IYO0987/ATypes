@@ -1,3 +1,3 @@
 # ATypes
 
-The type library of the ACommunity company.
+The type library of the AtsProfi Studio company.
