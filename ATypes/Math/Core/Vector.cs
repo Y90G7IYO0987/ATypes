@@ -1,9 +1,14 @@
-﻿namespace ATypes.Math.Core
+﻿using System;
+
+namespace ATypes.Math
 {
     public struct Vector
     {
         private readonly double _x;
         private readonly double _y;
+
+        public static readonly Vector Zero = new Vector(0, 0);
+        public static readonly Vector One = new Vector(1, 1);
 
         public double Length
         {
